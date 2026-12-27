@@ -9,3 +9,6 @@
     - فكرة وتطوير: مروان بن يكو — مكناس، المغرب.
    
   - التقنية: Cloudflare Workers + D1، واجهة عربية RTL في نفس الملف (dist/index.js).
+
+
+الرابط الحيّ: https://baddelni.marouanebnikkou.workers.dev
