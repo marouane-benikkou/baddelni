@@ -1,0 +1,9 @@
+name = "baddelni"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+# قاعدة البيانات: D1
+[[d1_databases]]
+binding = "DB"
+database_name = "baddelni"
+database_id = "4e0ff7c7-bccf-46a2-b1b0-dc505a96a356"
